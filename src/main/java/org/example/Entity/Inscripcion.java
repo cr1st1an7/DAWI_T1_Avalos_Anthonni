@@ -43,6 +43,10 @@ public class Inscripcion {
         return id;
     }
 
+    public void setId(Long id) {
+        this.id = id;
+    }
+
     public Estudiante getEstudiante() {
         return estudiante;
     }
@@ -65,5 +69,13 @@ public class Inscripcion {
 
     public void setFechaInscripcion(LocalDate fechaInscripcion) {
         this.fechaInscripcion = fechaInscripcion;
+    }
+
+    public estadoInscripcion getEstado() {
+        return estado;
+    }
+
+    public void setEstado(estadoInscripcion estado) {
+        this.estado = estado;
     }
 }

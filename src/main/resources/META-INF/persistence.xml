@@ -6,6 +6,12 @@
              version="3.0">
     <persistence-unit name="AcademiaPU">
 
+        <class>org.example.Entity.Estudiante</class>
+        <class>org.example.Entity.Curso</class>
+        <class>org.example.Entity.Profesor</class>
+        <class>org.example.Entity.Inscripcion</class>
+        <class>org.example.Entity.Curso_Profesor</class>
+
         <properties>
             <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/academiadb"/>
